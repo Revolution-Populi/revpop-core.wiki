@@ -94,7 +94,7 @@ Both keys -- active key and owner key -- can be obtained from this link; note th
 
 
 
-To get your private key, click on the public key, and then confirm that you would like to see the private key (the “Show” button below).
+To get your private key, click on the public key, and then confirm that you would like to see the private key (the “Show” button).
 
 
 As an added safety measure, in order to see your private key, you will also be required to enter your WebWallet password.
@@ -108,7 +108,7 @@ In the cli_wallet interface:
 
 `upgrade_account`
 
-ecample:
+example:
 ```
 >>> upgrade_account <accountname> true
 {
@@ -198,7 +198,7 @@ examle:
 
 ### 6. Voting
 
-Now, you can vote for yourself. Vote all of the shares in your account <accountname> in favor of your new witness.
+Now you can vote for yourself if you'd like to. You can vote all of the shares in your account <accountname> in favor of your new witness.
 
 `vote_for_witness`
 
