@@ -1,4 +1,3 @@
-# How to become a witness (Block Producer (BP))
 
 ## Requirements
 
