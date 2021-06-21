@@ -3,7 +3,7 @@
 ## Requirements
 
 * You need to register an account on the RevPop blockchain.  
-  See instructions on how to register an account [here](github link).
+  See instructions on how to register an account [here](https://github.com/Revolution-Populi/revpop-core/wiki/How-to-register-an-account-on-the-RevPop-blockchain).
 * You’ll need some RVP in the account to pay for the registration fee (10,000 Test RVP tokens will be provided automatically right after registration).
 * You’ll need the executable binary file which can be used natively with the Linux Operating System (which means you’ll need Linux on your PC, or you can use a Linux virtual machine from a cloud services provider), or you can just run a Docker container on Windows or Mac or Linux (see details [here](https://github.com/Revolution-Populi/revpop-core/blob/master/README.md)). A native Windows build will be provided in the future.
 * You’ll also need Lifetime Member (LTM) status (see instructions below).
