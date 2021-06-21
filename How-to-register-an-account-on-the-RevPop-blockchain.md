@@ -22,7 +22,7 @@ Click on the big blue “CREATE BACKUP NOW” button, this will allow the system
 After that, just click on the “DOWNLOAD” button.  
 You will need both the file and your password any time you want to log in on a different browser or computer. If you’re using the same browser, you just need your password to log in. 
 
-### 5. Your wallet has been created.
+### 5. Your wallet has been created
 
 The system should automatically award you 10,000 test RVP coins so that you can explore and test the system.
 
