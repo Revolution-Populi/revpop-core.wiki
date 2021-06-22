@@ -215,7 +215,7 @@ After the next maintenance interval has passed, run `get_global_properties` agai
 
 So, in short, you need to wait until the next maintenance interval until you can see votes that have been cast for your witness node.
 
-7. Configuration of the Witness Node
+### 7. Configuration of the Witness Node
 
 You need to find two values for running the witness node. First, type the command `get_witness` and then find two items:
 * the id (i.e. witness-id) which is displayed in `get_global_properties` when the witness is voted in.
