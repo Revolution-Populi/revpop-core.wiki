@@ -198,7 +198,7 @@ example:
 
 ### 6. Voting
 
-Now you can vote for yourself if you'd like to. You can vote all of the shares in your account <accountname> in favor of your new witness. The votes will include your balance plus any cash back rebate balance.
+Now you can vote for yourself if you'd like to. You can vote all of the shares in your account <accountname> in favor of your new witness. The votes will include your balance plus any cash back rebates you may get as a result of Lifetime Member status.
 
 `vote_for_witness`
 
