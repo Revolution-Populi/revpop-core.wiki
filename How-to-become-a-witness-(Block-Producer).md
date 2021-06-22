@@ -178,7 +178,7 @@ You can also see the current list of block producers (active_witnesses) with the
 
 `get_global_properties`
 
-examle:
+example:
 ```
 >>> get_global_properties
 {
@@ -198,7 +198,7 @@ examle:
 
 ### 6. Voting
 
-Now you can vote for yourself if you'd like to. You can vote all of the shares in your account <accountname> in favor of your new witness.
+Now you can vote for yourself if you'd like to. You can vote all of the shares in your account <accountname> in favor of your new witness. The votes will include your balance plus any cash back rebate balance.
 
 `vote_for_witness`
 
